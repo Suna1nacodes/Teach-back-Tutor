@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teach-Back Tutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Teach-Back Tutor</h1>
+      <p class="tagline">You only understand what you can explain. Teach a curious kid and find out what you missed.</p>
+    </header>
+
+    <!-- Screen 1: pick a topic -->
+    <section id="screen-start" class="screen">
+      <label for="topic">What do you want to teach?</label>
+      <div class="row">
+        <input id="topic" maxlength="80" placeholder="e.g. how vaccines work" autocomplete="off">
+        <button id="start-btn">Start teaching</button>
+      </div>
+      <p class="hint">Pick something you have studied. Your chat is never saved.</p>
+    </section>
+
+    <!-- Screen 2: the chat -->
+    <section id="screen-chat" class="screen" hidden>
+      <div class="topicbar">
+        <strong id="topic-label"></strong>
+        <button id="done-btn" class="secondary">Show my gap map</button>
+      </div>
+      <div id="chat" aria-live="polite"></div>
+      <div class="composer">
+        <textarea id="msg" rows="2" placeholder="Explain it in your own words..."></textarea>
+        <button id="mic-btn" class="secondary" hidden>Speak</button>
+        <button id="send-btn">Send</button>
+      </div>
+    </section>
+
+    <!-- Screen 3: the gap map -->
+    <section id="screen-map" class="screen" hidden>
+      <div class="scorebox">
+        <div id="score" class="score">0</div>
+        <p id="summary"></p>
+      </div>
+      <div class="zone solid"><h2>You explained these well</h2><ul id="solid-list"></ul></div>
+      <div class="zone shaky"><h2>These were shaky</h2><ul id="shaky-list"></ul></div>
+      <div class="zone missing"><h2>You never mentioned these</h2><ul id="missing-list"></ul></div>
+      <div class="zone practice"><h2>Practice questions</h2><ol id="practice-list"></ol></div>
+      <button id="again-btn">Teach another topic</button>
+    </section>
+
+    <p id="error" role="alert" hidden></p>
+  </main>
+  <footer>AI can make mistakes. Check important facts with your teacher or a trusted source. Chats are not stored.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
