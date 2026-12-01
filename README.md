@@ -2,7 +2,6 @@
 
 **Learn by teaching.** You pick a topic and explain it to an AI that acts like a curious 10-year-old. When you're done, it builds a **gap map** showing what you explained well, what was shaky, and what you never mentioned, plus practice questions for the weak spots.
 
-Built for **SLAY HACKS 2026**.
 
 ## The problem
 
