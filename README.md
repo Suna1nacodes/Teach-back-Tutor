@@ -63,7 +63,7 @@ Optional: set `GEMINI_MODEL` to change the Gemini model name.
 
 ## Live demo
 
-[Add your Vercel link here]
+https://teachabck-tutor-bfaak69oi-sunaina9.vercel.app/
 
 ## Author
 
